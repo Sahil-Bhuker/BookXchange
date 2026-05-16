@@ -124,5 +124,5 @@ npm run dev
 
 ## 🔹 Author
 
-**Rishav kumar**
+**Sahil**
 
